@@ -8,7 +8,8 @@ If the above sounds like another language, or makes no sense, please leave this 
 
 This GitHub exists to ensure that the host machine for this tool has a central repostiry for it's information, and to give Amiberry somewhere to download the latest XML.
 
-## *I want to contribute, and supply game settings* - **please read before posting any issues on this GitHub**
+## *I want to contribute, and supply game settings*
+**please read before posting any issues on this GitHub**
 
 There are only **two** acceptable ways to do this :
 
