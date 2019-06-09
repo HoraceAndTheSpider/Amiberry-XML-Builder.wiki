@@ -32,16 +32,18 @@ There are only **two** acceptable ways to do this :
 
 There are certain rules which must be adhered to when posting proposed changes which will be applied to the repo and eventually filter to the XML. Faiulre to follow these will result in requests being ignored and eventually deleted. 
 
-1. Clearly identify the game, and version of the game you are working from
+1. Post one issue per game please.
+
+2. Clearly identify the game, and version of the game you are working from
 - Supply the exact filename in use from the 'RetroPlay' packs
 - Supply from the existing XML the `<subpath>` tag for a shared name, which will allow the setting to be applied on future versions.
 - e.g. "Change requested for `Bloodwych_v2.51_0439.lha` , subpath: `Bloodwych`
 
-2. Clearly identify the changes to be made, and whether any existing settings should be removed.
+3. Clearly identify the changes to be made, and whether any existing settings should be removed.
 - e.g. "Current SCREEN WIDTH is set to 256 and this should be set to 262.
 
-3. State the reason for the change
+4. State the reason for the change
 - e.g. "This fixes a screen issue and allows the menu to be viewed correctly" 
 
-4. Do *not* provide an updated XML file or sections of the XML file. 
+5. Do *not* provide an updated XML file or sections of the XML file. 
 
