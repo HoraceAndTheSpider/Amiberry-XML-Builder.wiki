@@ -1,4 +1,4 @@
-### **The Amiberry XML Builder**
+# **About The Amiberry XML Builder**
 
 The Amiberry XML Builder is an automated tool which will routinely scan available Amiga WHDLoad Packs (Games) and pre-set various option which are to be used by the Amiga Emulator [Amiberry](https://github.com/midwan/amiberry) to aid game compatibility; storing the end results in an output XML file.
 
