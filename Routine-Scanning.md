@@ -14,7 +14,10 @@ The following is an extract from `cron -e` on the host machine, for updates/chec
 ```
 
 `xmlrefresh.sh` - downloads the latest script updates, generates the XML from scratch. (2am Monday morning)
+
 `github.sh` - re-uploads the newly created XML. (7am Monday, Wednesday, Friday mornings)
+
 `ftpsync.sh` - Downloads any new RetroPlay archives (4am Tuesday, Thursday and Saturday mornings)
+
 `xml.sh` - downloads the latest script updates, generates the XML with updates for new games only. (3am Wednesday and Friday mornings)
 
