@@ -32,3 +32,7 @@ righty
 lefttrigger
 righttrigger
 ```
+
+---
+
+Amiag Keys supported > [here](https://github.com/BlitterStudio/amiberry/blob/a2193fe92ae1a015dd958781649fd08e3ee2be7c/src/inputevents.def#L171)
