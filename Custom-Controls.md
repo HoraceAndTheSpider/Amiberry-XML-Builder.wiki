@@ -35,4 +35,11 @@ righttrigger
 
 ---
 
-Amiag Keys supported > [here](https://github.com/BlitterStudio/amiberry/blob/a2193fe92ae1a015dd958781649fd08e3ee2be7c/src/inputevents.def#L171)
+Amiga Keys supported > [here](https://github.com/BlitterStudio/amiberry/blob/a2193fe92ae1a015dd958781649fd08e3ee2be7c/src/inputevents.def#L171)
+
+---
+![Amiga-CD32-Controller-L]
+
+---
+
+[Amiga-CD32-Controller-L]:https://user-images.githubusercontent.com/8100500/208296420-9fc3a8ae-cd64-457b-b4ba-38326bc011d3.jpg
