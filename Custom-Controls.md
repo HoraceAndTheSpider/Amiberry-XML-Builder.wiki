@@ -46,7 +46,8 @@ Amiga Keys supported > [here](https://github.com/BlitterStudio/amiberry/blob/a21
 
 ---
 ![Amiga-CD32-Controller-L]
-
+![A500top]
 ---
 
 [Amiga-CD32-Controller-L]:https://user-images.githubusercontent.com/8100500/208296420-9fc3a8ae-cd64-457b-b4ba-38326bc011d3.jpg
+[A500top]:https://user-images.githubusercontent.com/8100500/208403346-c3e2ffe4-f4fa-4d6e-8842-fc3d53580783.jpg
