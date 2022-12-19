@@ -24,6 +24,8 @@ paddle3
 paddle4
 touchpad
 
+eg.: joyport1_amiberry_custom_none_x=M or joyport1_amiberry_custom_none_start=F1
+
 Axes:
 leftx
 lefty
@@ -31,6 +33,8 @@ rightx
 righty
 lefttrigger
 righttrigger
+
+eg.: joyport1_amiberry_custom_axis_none_lefttrigger=F3
 ```
 
 ---
