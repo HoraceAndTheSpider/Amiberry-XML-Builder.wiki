@@ -3,7 +3,7 @@
   - [Controller buttons](#controller-buttons)
   - [Ports](#ports)
 - [Amiga Keys](#amiga-keys)
-- [Amiga-CD32-Controller](#amiga-CD32-controller)
+- [Amiga CD32 Controller](#amiga-CD32-controller)
 
 ---
 # Introduction
