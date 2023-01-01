@@ -1,4 +1,4 @@
-The following is an extract from `cron -e` on the host machine, for updates/check scripts to be run
+The following is an extract from `crontab -e` on the host machine, for updates/check scripts to be run
 
 
 ```
